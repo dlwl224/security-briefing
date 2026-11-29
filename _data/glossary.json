@@ -112,6 +112,13 @@
     "post": "/briefing/2026-11-27/"
   },
   {
+    "term": "소프트웨어 공급망 공격",
+    "english": "Software Supply Chain Compromise",
+    "definition": "소비자에게 직접 침투하기 어렵자 제품을 만드는 공장이나 부품 배송 과정에 악성코드를 몰래 숨겨 납품받는 모든 사용자에게 피해를 주는 수법이다.",
+    "first_seen": "2026-11-30",
+    "post": "/briefing/2026-11-30/"
+  },
+  {
     "term": "스피어피싱",
     "english": "Spearphishing",
     "definition": "특정 사람을 미리 조사한 뒤, 그 사람이 관심 가질 만한 거짓 내용의 이메일 등을 보내 개인정보를 훔치는 해킹 기법이다.",
@@ -208,6 +215,13 @@
     "definition": "특정 시스템이나 웹서비스에 들어갈 수 있는 권한을 증명해 주는 일종의 '디지털 일회용 출입증'이다.",
     "first_seen": "2026-11-27",
     "post": "/briefing/2026-11-27/"
+  },
+  {
+    "term": "통합인증",
+    "english": "Single Sign-On (SSO)",
+    "definition": "놀이공원 자유이용권처럼 한 번만 아이디와 비밀번호로 로그인하면 연결된 여러 웹사이트나 서비스를 추가 로그인 없이 이용하는 기술이다.",
+    "first_seen": "2026-11-30",
+    "post": "/briefing/2026-11-30/"
   },
   {
     "term": "파이파이",
