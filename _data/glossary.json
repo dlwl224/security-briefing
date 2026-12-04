@@ -21,6 +21,13 @@
     "post": "/briefing/2026-11-27/"
   },
   {
+    "term": "CISA KEV",
+    "english": "Known Exploited Vulnerabilities",
+    "definition": "미국 사이버보안청이 해커들이 실제로 악용하고 있는 취약점들을 모아 집중적으로 관리하고 패치를 요구하는 위험 취약점 목록이다.",
+    "first_seen": "2026-12-05",
+    "post": "/briefing/2026-12-05/"
+  },
+  {
     "term": "CVSS",
     "english": "Common Vulnerability Scoring System",
     "definition": "컴퓨터 보안 취약점의 심각성을 0부터 10까지의 점수로 매겨 얼마나 위험한지 알려주는 객관적인 지표이다.",
@@ -91,6 +98,13 @@
     "post": "/briefing/2026-11-18/"
   },
   {
+    "term": "넷필터",
+    "english": "Netfilter",
+    "definition": "리눅스 컴퓨터로 오고 가는 모든 인터넷 신호를 검사하고 가로막거나 통과시키는 검문소 역할을 하는 소프트웨어 구조이다.",
+    "first_seen": "2026-12-05",
+    "post": "/briefing/2026-12-05/"
+  },
+  {
     "term": "다중 인증",
     "english": "Multi-Factor Authentication",
     "definition": "비밀번호 외에 스마트폰 알림이나 인증번호 등 두 가지 이상의 방법을 함께 써서 신원을 확인하는 안전장치이다.",
@@ -131,6 +145,13 @@
     "definition": "권한이 없는 사람이 허락 없이 남의 컴퓨터 시스템이나 비밀 자료실에 몰래 들어가는 행위이다.",
     "first_seen": "2026-11-27",
     "post": "/briefing/2026-11-27/"
+  },
+  {
+    "term": "상태 기반 방화벽",
+    "english": "Stateful Firewall",
+    "definition": "인터넷 신호가 이전에 주고받던 대화의 정상적인 흐름인지 맥락을 기억하고 판단하여 침입을 막는 똑똑한 경비원 방식이다.",
+    "first_seen": "2026-12-05",
+    "post": "/briefing/2026-12-05/"
   },
   {
     "term": "소프트웨어 공급망 공격",
@@ -229,6 +250,13 @@
     "definition": "특정한 규칙을 가진 문자열의 집합을 표현하는 형식으로, 주로 텍스트에서 원하는 문자를 찾을 때 사용한다.",
     "first_seen": "2026-12-01",
     "post": "/briefing/2026-12-01/"
+  },
+  {
+    "term": "정보보호 공시",
+    "english": "Information Security Disclosure",
+    "definition": "기업이 정보보호에 투자한 돈과 보안 담당 인력을 외부에 투명하게 밝히는 제도로, 식당이 음식 원산지와 위생 등급을 공개하는 것과 같다.",
+    "first_seen": "2026-12-05",
+    "post": "/briefing/2026-12-05/"
   },
   {
     "term": "제로데이",
