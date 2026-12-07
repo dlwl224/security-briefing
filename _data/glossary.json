@@ -77,6 +77,13 @@
     "post": "/briefing/2026-11-29/"
   },
   {
+    "term": "VDI(가상 데스크톱 인프라)",
+    "english": "Virtual Desktop Infrastructure",
+    "definition": "회사 서버 안에 가상의 컴퓨터를 만들어 두고, 직원들이 외부에서 원격으로 접속해 업무를 볼 수 있게 해주는 시스템이다.",
+    "first_seen": "2026-12-08",
+    "post": "/briefing/2026-12-08/"
+  },
+  {
     "term": "가맹점 식별번호",
     "english": "Merchant ID",
     "definition": "결제 시스템에서 개별 상점을 정확하게 구별하고 거래를 정산하기 위해 부여하는 고유 번호이다.",
@@ -313,6 +320,13 @@
     "definition": "여러 개의 보안 허점을 사방의 열쇠처럼 차례대로 엮어서 시스템 방어막을 뚫는 공격 방법이다.",
     "first_seen": "2026-11-26",
     "post": "/briefing/2026-11-26/"
+  },
+  {
+    "term": "취약점 체인",
+    "english": "Vulnerability Chain",
+    "definition": "작은 보안 구멍 여러 개를 순서대로 연결하여 시스템 전체를 뚫어버리는 공격 기법으로, 열쇠 구멍을 하나씩 맞춰 문을 따고 들어가는 것에 비유할 수 있다.",
+    "first_seen": "2026-12-08",
+    "post": "/briefing/2026-12-08/"
   },
   {
     "term": "콘텐츠 관리 시스템",
