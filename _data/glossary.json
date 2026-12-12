@@ -189,6 +189,13 @@
     "post": "/briefing/2026-12-05/"
   },
   {
+    "term": "서버 사이드 요청 위조",
+    "english": "Server-Side Request Forgery (SSRF)",
+    "definition": "공격자가 웹 서버를 속여서 서버 자신이 직접 내부 네트워크에 악성 요청을 보내도록 조종하는 공격 기법이다. 회사 경비원을 속여서 외부인은 들어갈 수 없는 금고실 안에 경비원이 직접 들어가 자료를 꺼내오게 만드는 상황에 비유할 수 있다.",
+    "first_seen": "2026-12-13",
+    "post": "/briefing/2026-12-13/"
+  },
+  {
     "term": "소프트웨어 공급망 공격",
     "english": "Software Supply Chain Compromise",
     "definition": "소비자에게 직접 침투하기 어렵자 제품을 만드는 공장이나 부품 배송 과정에 악성코드를 몰래 숨겨 납품받는 모든 사용자에게 피해를 주는 수법이다.",
