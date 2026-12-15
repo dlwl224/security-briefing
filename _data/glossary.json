@@ -231,6 +231,13 @@
     "post": "/briefing/2026-11-28/"
   },
   {
+    "term": "시스템 호출",
+    "english": "System Call",
+    "definition": "프로그램이 컴퓨터 운영체제의 핵심 기능에 심부름을 요청하는 방식으로, 손님이 식당 직원에게 주문서를 전달하는 것과 같다.",
+    "first_seen": "2026-12-16",
+    "post": "/briefing/2026-12-16/"
+  },
+  {
     "term": "알려진 악용 취약점 목록",
     "english": "Known Exploited Vulnerabilities (KEV)",
     "definition": "미국 사이버보안청(CISA)이 실제 해커들이 공격에 활발히 쓰고 있는 것으로 확인된 위험한 보안 구멍들만 모아 긴급 조치를 명령하는 블랙리스트다. 실제 현장에서 쓰이는 지명수배 명부와 같다.",
