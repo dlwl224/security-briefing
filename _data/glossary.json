@@ -126,6 +126,13 @@
     "post": "/briefing/2026-11-18/"
   },
   {
+    "term": "공통 취약점 점수 시스템",
+    "english": "Common Vulnerability Scoring System (CVSS)",
+    "definition": "보안 구멍이 얼마나 위험하고 악용하기 쉬운지 0점부터 10점까지 점수로 매겨 심각도를 한눈에 알 수 있게 한 표준 지표다.",
+    "first_seen": "2026-12-17",
+    "post": "/briefing/2026-12-17/"
+  },
+  {
     "term": "넷필터",
     "english": "Netfilter",
     "definition": "리눅스 컴퓨터로 오고 가는 모든 인터넷 신호를 검사하고 가로막거나 통과시키는 검문소 역할을 하는 소프트웨어 구조이다.",
@@ -222,6 +229,13 @@
     "definition": "소비자에게 직접 침투하기 어렵자 제품을 만드는 공장이나 부품 배송 과정에 악성코드를 몰래 숨겨 납품받는 모든 사용자에게 피해를 주는 수법이다.",
     "first_seen": "2026-11-30",
     "post": "/briefing/2026-11-30/"
+  },
+  {
+    "term": "스미싱",
+    "english": "Smishing",
+    "definition": "문자메시지(SMS)와 낚시(Phishing)의 합성어로, 거짓 안내 문자를 보내 가짜 링크를 누르게 만들어 개인정보나 돈을 빼앗는 사기 수법이다.",
+    "first_seen": "2026-12-17",
+    "post": "/briefing/2026-12-17/"
   },
   {
     "term": "스피어피싱",
