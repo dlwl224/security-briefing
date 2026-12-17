@@ -98,6 +98,13 @@
     "post": "/briefing/2026-11-26/"
   },
   {
+    "term": "가상사설망",
+    "english": "VPN (Virtual Private Network)",
+    "definition": "외부의 공용 인터넷망을 쓸 때 마치 회사나 집 내부 네트워크에 직접 안전하게 연결된 것처럼 암호화된 전용 통로를 만들어주는 기술이다.",
+    "first_seen": "2026-12-18",
+    "post": "/briefing/2026-12-18/"
+  },
+  {
     "term": "가상자산 채굴",
     "english": "Cryptocurrency Mining",
     "definition": "컴퓨터의 강력한 연산 능력을 동원해 가상화폐를 얻는 과정이다. 해커들은 남의 컴퓨터 몰래 이 기능을 심어서 공짜로 코인을 캐간다.",
@@ -215,6 +222,13 @@
     "definition": "인터넷 신호가 이전에 주고받던 대화의 정상적인 흐름인지 맥락을 기억하고 판단하여 침입을 막는 똑똑한 경비원 방식이다.",
     "first_seen": "2026-12-05",
     "post": "/briefing/2026-12-05/"
+  },
+  {
+    "term": "생성형 AI 공격 도구",
+    "english": "AI-Assisted Attack Tools",
+    "definition": "해커가 침투 경로를 찾거나 악성코드를 작성할 때 인공지능을 조수처럼 활용하여 공격 속도와 정교함을 높이는 자동화된 해킹 수단이다.",
+    "first_seen": "2026-12-18",
+    "post": "/briefing/2026-12-18/"
   },
   {
     "term": "서버 사이드 요청 위조",
@@ -425,6 +439,13 @@
     "definition": "작은 보안 구멍 여러 개를 순서대로 연결하여 시스템 전체를 뚫어버리는 공격 기법으로, 열쇠 구멍을 하나씩 맞춰 문을 따고 들어가는 것에 비유할 수 있다.",
     "first_seen": "2026-12-08",
     "post": "/briefing/2026-12-08/"
+  },
+  {
+    "term": "취약점 평가 체계",
+    "english": "CVSS (Common Vulnerability Scoring System)",
+    "definition": "소프트웨어 결함이 얼마나 위험한지를 0점부터 10점까지의 객관적인 숫자로 나타낸 점수 체계로, 10점에 가까울수록 위험도가 높다.",
+    "first_seen": "2026-12-18",
+    "post": "/briefing/2026-12-18/"
   },
   {
     "term": "콘텐츠 관리 시스템",
