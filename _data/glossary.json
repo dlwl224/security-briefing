@@ -182,6 +182,13 @@
     "post": "/briefing/2026-11-24/"
   },
   {
+    "term": "명령 주입 공격",
+    "english": "Command Injection",
+    "definition": "입력창에 일반 데이터 대신 컴퓨터 관리자 명령어를 몰래 끼워 넣어 시스템이 원치 않는 동작을 강제로 수행하게 만드는 공격 기법이다.",
+    "first_seen": "2026-12-19",
+    "post": "/briefing/2026-12-19/"
+  },
+  {
     "term": "모의해킹",
     "english": "Penetration Testing",
     "definition": "진짜 해커가 공격하기 전에 보안 전문가가 아군 편에서 침투를 시도해보며 방어벽의 틈새를 찾아내는 훈련이다.",
@@ -341,6 +348,13 @@
     "definition": "우체부에게 편지를 보낸 사람의 주소가 위조되지 않은 진짜 발송자가 맞는지 확인해 주는 온라인 신분증 검사 제도다.",
     "first_seen": "2026-12-15",
     "post": "/briefing/2026-12-15/"
+  },
+  {
+    "term": "이상거래탐지시스템",
+    "english": "Fraud Detection System (FDS)",
+    "definition": "평소와 다른 장소나 기기에서 결제가 이뤄지는 등 의심스러운 행동 패턴을 인공지능과 규칙으로 실시간 감지해 차단하는 감시망이다.",
+    "first_seen": "2026-12-19",
+    "post": "/briefing/2026-12-19/"
   },
   {
     "term": "이중 협박",
