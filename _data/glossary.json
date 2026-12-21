@@ -392,6 +392,13 @@
     "post": "/briefing/2026-11-20/"
   },
   {
+    "term": "인증 취약점",
+    "english": "Authentication Flaw",
+    "definition": "건물 출입문에서 신분증을 제대로 확인하지 않아 신분증이 없거나 가짜 신분증을 낸 사람도 드나들 수 있게 만든 시스템 결함을 말한다.",
+    "first_seen": "2026-12-21",
+    "post": "/briefing/2026-12-21/"
+  },
+  {
     "term": "인증 토큰",
     "english": "Authentication Token",
     "definition": "웹사이트나 프로그램에 로그인했을 때 열쇠 대신 내 신분을 증명하기 위해 발급받는 디지털 통행증이다.",
@@ -544,6 +551,13 @@
     "definition": "하나의 물리적 컴퓨터 안에 여러 개의 가상 컴퓨터를 만들고 서로 방해받지 않도록 관리해 주는 소프트웨어 관리자 역할을 한다.",
     "first_seen": "2026-12-07",
     "post": "/briefing/2026-12-07/"
+  },
+  {
+    "term": "해외정보감시법(FISA)",
+    "english": "Foreign Intelligence Surveillance Act",
+    "definition": "미국 정부가 국가 안보를 위협하는 외국의 스파이나 테러 혐의자를 감시하고 관련 통신 정보를 수집할 수 있도록 절차를 규정한 법률이다.",
+    "first_seen": "2026-12-21",
+    "post": "/briefing/2026-12-21/"
   },
   {
     "term": "환경변수",
