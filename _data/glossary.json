@@ -238,6 +238,13 @@
     "post": "/briefing/2026-12-20/"
   },
   {
+    "term": "복호화",
+    "english": "Decryption",
+    "definition": "알아볼 수 없게 암호화된 데이터를 원래의 읽을 수 있는 상태로 되돌리는 과정이다.",
+    "first_seen": "2026-12-24",
+    "post": "/briefing/2026-12-24/"
+  },
+  {
     "term": "비인가 접근",
     "english": "Unauthorized Access",
     "definition": "권한이 없는 사람이 허락 없이 남의 컴퓨터 시스템이나 비밀 자료실에 몰래 들어가는 행위이다.",
@@ -285,6 +292,13 @@
     "definition": "소비자에게 직접 침투하기 어렵자 제품을 만드는 공장이나 부품 배송 과정에 악성코드를 몰래 숨겨 납품받는 모든 사용자에게 피해를 주는 수법이다.",
     "first_seen": "2026-11-30",
     "post": "/briefing/2026-11-30/"
+  },
+  {
+    "term": "스마트RPA",
+    "english": "Smart Robotic Process Automation",
+    "definition": "사람이 하던 반복적인 컴퓨터 업무를 로봇 소프트웨어가 대신 처리해 주는 디지털 비서 기술이다.",
+    "first_seen": "2026-12-24",
+    "post": "/briefing/2026-12-24/"
   },
   {
     "term": "스미싱",
