@@ -7,6 +7,13 @@
     "post": "/briefing/2026-11-23/"
   },
   {
+    "term": "AI 해킹 프레임워크",
+    "english": "AI-powered Hacking Framework",
+    "definition": "인공지능 로봇이 공격 대상을 찾고 침투하는 과정을 사람 대신 초고속으로 자동 수행하도록 만든 해킹 도구 패키지이다.",
+    "first_seen": "2026-12-27",
+    "post": "/briefing/2026-12-27/"
+  },
+  {
     "term": "API",
     "english": "Application Programming Interface",
     "definition": "서로 다른 소프트웨어가 대화를 나누고 데이터를 주고받을 수 있게 해주는 규칙이자 디지털 소통 창구다.",
@@ -271,6 +278,13 @@
     "definition": "해킹 공격을 당해 시스템 일부가 망가지더라도 완전히 멈추지 않고 버텨내며 원래 상태로 빠르게 되돌아오는 능력이다. 오뚝이처럼 맞아도 쓰러지지 않고 회복하는 체력에 비유할 수 있다.",
     "first_seen": "2026-12-09",
     "post": "/briefing/2026-12-09/"
+  },
+  {
+    "term": "사회공학 공격",
+    "english": "Social Engineering",
+    "definition": "시스템의 기술적 취약점 대신 사람의 심리나 호기심, 친분 관계를 이용해 속여서 기밀 정보나 암호를 빼내는 사기 수법이다.",
+    "first_seen": "2026-12-27",
+    "post": "/briefing/2026-12-27/"
   },
   {
     "term": "상태 기반 방화벽",
