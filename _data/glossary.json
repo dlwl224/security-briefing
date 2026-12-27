@@ -322,6 +322,13 @@
     "post": "/briefing/2026-12-25/"
   },
   {
+    "term": "소스코드",
+    "english": "Source Code",
+    "definition": "프로그래머가 작성한 컴퓨터 프로그램의 설계도로, 소프트웨어가 어떻게 작동하는지 적혀 있는 텍스트 문서이다.",
+    "first_seen": "2026-12-28",
+    "post": "/briefing/2026-12-28/"
+  },
+  {
     "term": "소프트웨어 공급망 공격",
     "english": "Software Supply Chain Compromise",
     "definition": "소비자에게 직접 침투하기 어렵자 제품을 만드는 공장이나 부품 배송 과정에 악성코드를 몰래 숨겨 납품받는 모든 사용자에게 피해를 주는 수법이다.",
@@ -336,11 +343,25 @@
     "post": "/briefing/2026-12-24/"
   },
   {
+    "term": "스마트팩토리",
+    "english": "Smart Factory",
+    "definition": "공장의 모든 기계와 설비에 센서와 인터넷을 연결하여 데이터을 수집하고 스스로 불량을 줄이며 생산을 최적화하는 첨단 공장이다.",
+    "first_seen": "2026-12-28",
+    "post": "/briefing/2026-12-28/"
+  },
+  {
     "term": "스미싱",
     "english": "Smishing",
     "definition": "문자메시지(SMS)와 낚시(Phishing)의 합성어로, 거짓 안내 문자를 보내 가짜 링크를 누르게 만들어 개인정보나 돈을 빼앗는 사기 수법이다.",
     "first_seen": "2026-12-17",
     "post": "/briefing/2026-12-17/"
+  },
+  {
+    "term": "스테이블코인",
+    "english": "Stablecoin",
+    "definition": "가상자산의 가격 변동성을 줄이기 위해 미국 달러 등 기존 화폐의 가치에 1대 1로 연동되도록 만든 암호화폐이다.",
+    "first_seen": "2026-12-28",
+    "post": "/briefing/2026-12-28/"
   },
   {
     "term": "스피어피싱",
